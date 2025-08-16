@@ -1,0 +1,21 @@
+{
+  "name": "july-2025-final-project-and-deployment-bolanle01",
+  "version": "1.0.0",
+  "description": "You're now ready to bring everything together—HTML, CSS, JavaScript, planning, structure, and deployment. This final project challenges you to **conceptualize, build, and deploy a multi-page website** that is responsive, interactive, and ready for the real world.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PLP-WebTechnologies/july-2025-final-project-and-deployment-Bolanle01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PLP-WebTechnologies/july-2025-final-project-and-deployment-Bolanle01/issues"
+  },
+  "homepage": "https://github.com/PLP-WebTechnologies/july-2025-final-project-and-deployment-Bolanle01#readme"
+}
